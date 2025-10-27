@@ -8,7 +8,7 @@ terraform {
 }
 provider "azurerm" {
   features {}
-    subscription_id = "54ff4cf6-32b8-4112-ac42-05a514813214"
+    use_msi = true
 }
 resource "azurerm_resource_group" "rg" {
   location   = "centralindia"
